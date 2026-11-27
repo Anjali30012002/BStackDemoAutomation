@@ -1,0 +1,21 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="BStackDemo Automation Test Suite">
+
+    <listeners>
+        <listener class-name="listeners.ExtentReportListener"/>
+    </listeners>
+
+    <test name="BStackDemo Functional Tests">
+
+        <classes>
+            <class name="tests.ProductSortingTest"/>
+            <class name="tests.LoginTest"/>
+            <class name="tests.AddToCartTest"/>
+            <class name="tests.CheckoutTest"/>
+        </classes>
+
+    </test>
+
+</suite>
